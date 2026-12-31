@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a Professor at the University of California, Davis, where I currently serve as chair of the Department of Linguistics. I am additionally
+I am a Professor in the Department of Linguistics at the University of California, Davis, where I lead the Computational Linguistics Lab. I am additionally
 affiliated with the Computer Science graduate program, the Cognitive Science program, and the Computational Social Science designated emphasis.
 
 **Prospective students**: Please read [this](prospectivestudents.html) before sending me email.
@@ -19,12 +19,13 @@ affiliated with the Computer Science graduate program, the Cognitive Science pro
 - Natural Language Processing
 - Automatic analysis of child language
 - Computational models of syntax
+- Conversational AI in healthcare 
 - Language Technology applications
 
 ## Brief Bio
 
 ### University of California, Davis (2016-present)
-I am chair of the Department of Linguistics, with additional affiliations with Cognitive Science and Computer Science. I also run the [Computational Linguistics Laboratory](https://compling.ucdavis.edu). A small sample of topics in our recent projects include toxicity and bias in language models, computational models of syntax, automatic measurement of child language development, and language technology in healthcare. 
+I am a professor in the Department of Linguistics at UC Davis, with additional affiliations with Cognitive Science and Computer Science. I served as chair of the Department of Linguistics from 2024 to 2026, and as chair of the Linguistics Graduate Program from 2018 to 2023. Since 2016, I have run the UC Davis [Computational Linguistics Laboratory](https://compling.ucdavis.edu). A small sample of topics in our recent projects include toxicity and bias in language models, conversational AI in healthcare applications, computational models of syntax, and automatic measurement of child language development. 
 
 ### KITT.AI (2015-2016)
 I was a co-founder of [KITT.AI](https://techcrunch.com/2017/07/05/baidu-acquires-natural-language-startup-kitt-ai-maker-of-chatbot-engine-chatflow/), a startup acquired by Baidu.
