@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Kenji Sagae"
 title_separator          : "-"
 name                     : &name "Kenji Sagae"
-description              : &description "Professor and Chair at UC Davis"
+description              : &description "Professor at UC Davis"
 url                      : https://compling.ucdavis.edu/sagae # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "ucdaviscompling/sagae"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Kenji Sagae"
   avatar           : "KenjiSagae_2023.jpg"
-  bio              : "Professor and Chair<br>UC Davis"
+  bio              : "Professor <br>UC Davis"
   location         : Kerr Hall 268 
   employer         : 
   pubmed           : 
