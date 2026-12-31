@@ -18,8 +18,8 @@ redirect_from:
 - B.S. 1999. University of California, Los Angeles. Computer Science with Linguistics minor
 
 ## Academic Positions
-- Chair, Deapartment of Linguistics. 2023 - present. University of California, Davis.
 - Professor, Department of Linguistics. 2023 - present. University of California, Davis, Department of Linguistics.
+- Chair, Department of Linguistics. 2023 - 2025. University of California, Davis.
 - Director, linguistics graduate program 2018 - 2022. University of California, Davis.
 - Associate Professor. 2020 - 2023. University of California, Davis, Department of Linguistics.
 - Assistant Professor. 2016 - 2020. University of California, Davis, Department of Linguistics.
@@ -40,12 +40,17 @@ redirect_from:
 - Foundations of Artificial Intelligence. USC CSCI 561 (56 students). 2012.
 
 ## Service (external)
-- General Chair, 16th International Conferene on Parsing Technologies (IWPT 2020).
-- General Chair, 15th International Conferene on Parsing Technologies (IWPT 2017).
-- Secretary, ACL Special Interest Group on Natural Language Parsing (SIGPARSE). 2020 - present.
+- President, ACL Special Interest Group on Natural Language Parsing (SIGPARSE). 2026 - present.
+- Action Editor, TACL. 2025 - present.
+- Program Co-Chair, 18th International Conference on Parsing Technologies (IWPT 2025).
+- Area chair, ACL Rolling Review (ARR). 2024 - present.
+- Program Co-Chair, 17th International Conference on Parsing Technologies (IWPT 2021).
+- General Chair, 16th International Conference on Parsing Technologies (IWPT 2020).
+- General Chair, 15th International Conference on Parsing Technologies (IWPT 2017).
+- Secretary, ACL Special Interest Group on Natural Language Parsing (SIGPARSE). 2020 - 2026.
 - Information Officer, ACL Special Interest Group on Natural Language Parsing (SIGPARSE). 2005 - 2020.
 - Editorial board, Computational Linguistics. 2015 - 2017.
-- Associate Editor, ACM TALLIP. 2015 - present.
+- Associate Editor, ACM TALLIP. 2015 - 2022.
 - Senior Area Chair or Area Chair for various NLP and computational linguistics conferences (e.g ACL, NAACL, Coling, EMNLP, EACL).
 - Standing reviewer, Transactions of the Association for Computational Linguistics (TACL)
 - Ad hoc reviewer. Computational Linguistics, Language, Liguistics Vanguard, JAIR, Computational Intelligence, Journal of Child Language, Journal of Natural Language Engineering, Computer Speech and Language, ACM Transactions of Asian Language and Information Processing.
